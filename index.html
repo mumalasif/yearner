@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f3e8d5">
+  <title>Dear Yearner ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="page active" id="home">
+      <div class="lights" aria-hidden="true">✨ 💗 ✨ 🕯️ ✨</div>
+      <p class="eyebrow">A little place for everything</p>
+      <h1 class="main-title">Welcome back yearner</h1>
+      <p class="subtitle">Some things deserve to be lived twice.</p>
+      <div class="home-buttons">
+        <button class="pink-button" id="show-library">Live back what you have had ♡</button>
+        <span class="or">or</span>
+        <button class="pink-button" id="add-entry-home">Add a new encounter you had ✉</button>
+      </div>
+      <div class="decorations" aria-hidden="true">♡ 💔 🦢 🥀 ♡</div>
+      <p class="footer">“For the moments that never really left.”</p>
+    </section>
+
+    <section class="page" id="library">
+      <header class="top-bar">
+        <button class="logo" data-page="home">Dear Yearner</button>
+        <button class="back-button" data-page="home">← Home</button>
+      </header>
+      <h1 class="section-title">Your encounters</h1>
+      <p class="section-subtitle">Every little thing you decided to keep.</p>
+      <div class="entries" id="entries-list"></div>
+      <button class="pink-button" id="add-entry-library">+ Add another memory</button>
+    </section>
+
+    <section class="page" id="editor">
+      <header class="top-bar">
+        <button class="logo" data-page="home">Dear Yearner</button>
+        <button class="back-button" data-page="library">← Back</button>
+      </header>
+      <h1 class="section-title" id="editor-heading">A new encounter</h1>
+      <p class="section-subtitle">Take your time. There’s no rush here.</p>
+      <form class="editor" id="entry-form">
+        <label for="entry-title">Give this memory a title ♡</label>
+        <input id="entry-title" type="text" maxlength="120" placeholder="The day everything felt different..." required>
+        <label for="entry-date">When did it happen?</label>
+        <input id="entry-date" type="date">
+        <label for="entry-content">Tell me everything...</label>
+        <textarea id="entry-content" placeholder="Start writing here. Every little detail, every thought, every feeling..." required></textarea>
+        <div class="editor-actions">
+          <button class="pink-button" type="submit">Save this encounter ♡</button>
+          <button class="secondary-button" type="button" data-page="library">Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="page" id="reading">
+      <header class="top-bar">
+        <button class="logo" data-page="home">Dear Yearner</button>
+        <button class="back-button" data-page="library">← All memories</button>
+      </header>
+      <article class="story">
+        <h2 id="story-title"></h2>
+        <p class="story-date" id="story-date"></p>
+        <div class="story-content" id="story-content"></div>
+        <div class="story-actions">
+          <button class="pink-button" id="edit-entry">Edit memory ✎</button>
+          <button class="danger-button" id="delete-entry">Delete</button>
+        </div>
+      </article>
+      <div class="decorations" aria-hidden="true">♡ 🥀 ♡</div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
